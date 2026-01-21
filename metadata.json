@@ -1,0 +1,8 @@
+
+{
+  "name": "业乐教育中心奖励系统",
+  "description": "基于 AI 的学生成长激励管理系统，支持积分管理、愿望兑换及历史存档。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
